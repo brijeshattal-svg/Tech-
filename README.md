@@ -31,7 +31,11 @@ npm install
 npm run dev
 curl -X POST -H "Authorization: Bearer $TRIAGE_SECRET" localhost:3000/api/triage
 npm run reset                # clear labels to run again
+npm run demo:add -- 1        # add a fresh set of untagged messages
+npm run demo                 # show input, run the route, show the output
 ```
+
+[`DEMO.md`](DEMO.md) is the script for recording a walkthrough.
 
 Agent B: `claude -p "Triage every untagged message"` in this folder, with the Supabase MCP server from [`.mcp.json`](.mcp.json).
 

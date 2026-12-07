@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "reset": "node --env-file=.env.local scripts/reset.mjs"
+    "reset": "node --env-file=.env.local scripts/reset.mjs",
+    "demo": "node --env-file=.env.local scripts/demo.mjs",
+    "demo:add": "node --env-file=.env.local scripts/demo-add.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
